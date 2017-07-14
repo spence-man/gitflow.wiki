@@ -1,8 +1,14 @@
 ## Automated Testing Tools
 
-This is a guide for setting up and using Codeception and WP-Browser. Codeception is all-purpose testing framework for PHP. Codeception tests are written in scenario driven manner and are very simple to write, read, and maintain. Codeception can run acceptance, functional, unit tests, keeping all them inside one framework. As well, Codeception is built on top of PHPUnit and is able to execute its tests.
+This is a guide for setting up and using Codeception and WP-Browser. Codeception is all-purpose testing framework for PHP. 
 
-WP-browser is package built for using Codeception with WordPress. It uses a specific set of extensions including installing the latest Codeception. This package will add more than one module to Codeception to ease WordPress testing. This includes WordPress defined functions, constants, classes and methods in any test. 
+**Codeception**
+
+Codeception tests are written in scenario driven manner and are very simple to write, read, and maintain. It can run acceptance, functional, unit tests, keeping all them inside one framework. As well, it is built on top of PHPUnit and is able to execute its tests.
+
+**Wp-Browser**
+
+WP-browser is a package built for using Codeception with WordPress. It uses a specific set of extensions to ease WordPress testing. This includes WordPress defined functions, constants, classes and methods in any test. See the [modules](https://github.com/lucatume/wp-browser#modules) for more specific information. 
 
 ### REQUIREMENTS
 
@@ -37,10 +43,10 @@ composer require lucatume/wp-browser --dev
 
 ### Resources ###
 
-[Composer](https://getcomposer.org/)
-[Codeception](http://codeception.com/)
-[Codeception for Wordpress](http://codeception.com/for/wordpress)
-[Wp-browser](https://github.com/lucatume/wp-browser)
+* [Composer](https://getcomposer.org/)
+* [Codeception](http://codeception.com/)
+* [Codeception for Wordpress](http://codeception.com/for/wordpress)
+* [Wp-browser](https://github.com/lucatume/wp-browser)
 
 
 
