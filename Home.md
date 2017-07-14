@@ -17,7 +17,7 @@ WP-browser is a package built for using Codeception with WordPress. It uses a sp
 * Codeception (2.3.4)
 
 
-_note - Wp-Browser will install the latest Codeception._
+**note:** Wp-Browser will install the latest Codeception.
 
 ### Installation
 
