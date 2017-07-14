@@ -6,13 +6,18 @@ WP-browser is package built for using Codeception with WordPress. It uses a spec
 
 ### REQUIREMENTS
 
-* Composer 1.4.2 or >
-* Wp-Browser 
-* Codeception 2.3.4 or >
+* Composer (1.4.2)
+* Wp-Browser (1.21)
+* Codeception (2.3.4)
+
 
 _note - Wp-Browser will install the latest Codeception._
 
-**Install Composer**
+### Installation
+
+* Install Composer
+
+Composer is a tool for dependency management in PHP. _See the [chap-press wiki](https://github.com/chapmanu/chap-press/wiki) for more information on Composer._
 
 ```
 brew update
@@ -20,22 +25,17 @@ brew install composer
 composer --version
 ```
 
-**Installing Codeception for Wordpress**
+* Install Codeception for Wordpress 
 
-Once composer is installed, the WPBrowser package can be installed. This will install Codeception for you.
+Once composer is installed, the WPBrowser package can be installed. This will install Codeception for you. 
 
 ```
 composer require lucatume/wp-browser --dev
 ```
 
-**Reference Notes**
-
-Composer is a tool for dependency management in PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you. It is Similar to Node's npm & Ruby's bundler. 
-
-Composer deals with "packages" or libraries, but it manages them on a per-project basis, installing them in a directory (e.g. vendor) inside your project.To start using Composer in your project, all you need is a composer.json file. This file will hold all the packages you intend to use. Typically these would be installed for your project folder and the command: composer install will install these packages.
 
 
-**Resources**
+### Resources ###
 
 [Composer](https://getcomposer.org/)
 [Codeception](http://codeception.com/)
