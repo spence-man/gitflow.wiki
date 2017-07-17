@@ -34,7 +34,7 @@ WP-browser is a package built for using Codeception with WordPress. It uses a sp
 
 ### Installation
 
-* Install Composer
+1. Install Composer
 
 ```
 brew update
@@ -44,7 +44,7 @@ composer --version
 
 Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you. Navigate to project folder root and simply use composer:
 
-* composer require lucatume/wp-browser --dev 
+2. composer require lucatume/wp-browser --dev 
 
 This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses.
 
@@ -54,15 +54,17 @@ Navigate to project folder root and simply use composer:
 composer install
 ```
 
+3. Create Database Dump *
 
-
-* Create Database Dump *
 ```
 cd tests/_data/
 mysqldump chappress_dev > dump.sql
 ```
-* Verify Installation
-Installation is now complete. 
+
+4. Verify Installation
+
+Installation is now complete.
+ 
 `./vendor/bin/codecept --version`
 
 
