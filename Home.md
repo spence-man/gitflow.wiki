@@ -57,7 +57,16 @@ cd tests/_data/
 mysqldump chappress_dev > dump.sql
 ```
 
-4. **Verify Installation**
+4. **Verify Wordpress Info**
+The Acceptance and Functional Suites should match your local settings.
+Verify the admin and username that your are using in Wordpress in:
+
+```
+tests/acceptance.suite.yml
+tests/functional.suite.yml
+```
+
+5. **Verify Installation**
 
 Installation is now complete.
  
