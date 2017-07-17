@@ -45,23 +45,32 @@ composer --version
 Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you. Navigate to project folder root and simply use composer:
 
 * composer require lucatume/wp-browser --dev 
+
+This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses.
+
 Navigate to project folder root and simply use composer: 
 
 ```
 composer install
 ```
 
-This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses. 
 
-**Codeception is executed** as:
 
-`./vendor/bin/codecept`
-
-**Create Database Dump**
+* Create Database Dump *
 ```
 cd tests/_data/
 mysqldump chappress_dev > dump.sql
 ```
+* Verify Installation
+Installation is now complete. 
+`./vendor/bin/codecept --version`
+
+
+### Usage ###
+
+**Codeception is executed** as:
+
+`./vendor/bin/codecept`
 
 For brevity, you can create an **alias** that refers to that path:
 
@@ -69,8 +78,6 @@ For brevity, you can create an **alias** that refers to that path:
 alias codecept=./vendor/bin/codecept
 codecept run
 ```
-
-### Usage ###
 
 | Command | Description |
 | --- | --- |
