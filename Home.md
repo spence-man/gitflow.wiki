@@ -58,6 +58,7 @@ mysqldump chappress_dev > dump.sql
 ```
 
 4. **Verify Wordpress Info**
+
 The Acceptance and Functional Suites should match your local settings.
 Verify the admin and username that your are using in Wordpress in:
 
