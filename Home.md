@@ -4,8 +4,8 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 
 ### Table of Contents ###
 
-1. [Requirements](#requirements)
-2. [Introduction](#introduction)
+1. [Introduction](#introduction)
+2. [Requirements](#requirements)
 3. [Installation](#installation)
 4. [Usage](#usage)
 5. [Directories](#directories)
@@ -56,8 +56,6 @@ This package will generate the `vendor` folder with numerous packages and depend
 **Codeception is executed** as:
 
 `./vendor/bin/codecept`
-
-
 
 **Create Database Dump**
 ```
