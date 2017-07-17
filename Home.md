@@ -93,40 +93,14 @@ Then follow with the command you want:
 | --- | --- |
 | `codecept run` | Run all tests |
 | `codecept run acceptance` | Run a specific test |
+| `codecept run dry-run acceptance` | Do a dry run of a specific test |
+| `codecept run --steps` | Print a step-by-step execution |
+| `codecept run --debug` | Print steps and debug information |
+| `codecept run --html` | Prints a stylized html report |
+| `codecept generate:cept functional "PostInsertion"` | Generate a functional test |
+| `codecept generate:cest acceptance "UserTest"` | Generate an acceptance test |
+| `codecept run --h` | General help |
 
-
-**Run All Tests**
-
-`codecept run`
-
-**Run a Specific Test**
-
-`codecept run Acceptance`
-
-**Do a Dry Run of a Specific Test**
-
-`codecept run dry-run acceptance`
-
-**The generate command can create many types of tests/configurations**
-
-`codecept generate:cept functional "PostInsertion"`
-
-`codecept generate:cest acceptance "UserTest"`
-
-**Print a step-by-step execution**
-
-`codecept run --steps`
-
-**Print steps and debug information**
-
-`codecept run --debug`
-
-**Prints a stylized html report**
-
-`codecept run --html`
-
-**General help**
-`codecept run --h`
 
 See [Commands](http://codeception.com/docs/reference/Commands) or [WordPress for Codeception](http://codeception.com/for/wordpress)for more Info
 
