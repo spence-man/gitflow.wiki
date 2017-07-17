@@ -23,8 +23,6 @@ WP-browser is a package built for using Codeception with WordPress. It uses a sp
 
 * Install Composer
 
-Composer is a tool for dependency management in PHP. _See the [chap-press wiki](https://github.com/chapmanu/chap-press/wiki) for more information on Composer._
-
 ```
 brew update
 brew install composer
@@ -140,7 +138,10 @@ note: there is no space between -p & password.
 
 ### Resources ###
 
+
+Composer is a tool for dependency management in PHP. _See the [chap-press wiki](https://github.com/chapmanu/chap-press/wiki) for more information on Composer._
 * [Composer](https://getcomposer.org/)
+
 * [Codeception](http://codeception.com/)
 * [Codeception for Wordpress](http://codeception.com/for/wordpress)
 * [Wp-browser](https://github.com/lucatume/wp-browser)
