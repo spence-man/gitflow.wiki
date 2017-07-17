@@ -87,7 +87,7 @@ For brevity, you can create an alias that refers to that path:
 Then follow with the command you want:
 `codecept run`
 
-**Commands**
+***
 
 | Command | Description |
 | --- | --- |
