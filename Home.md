@@ -54,7 +54,9 @@ Testing can be generated on the fly using codecept commands.
 * [Wp-browser](https://github.com/lucatume/wp-browser)
 
 
-These files include:
+These folders and files include:
+
+
 
 ```
 |-- tests
@@ -70,9 +72,7 @@ These files include:
     `-- unit.suite.yml
     `-- wpunit.suite.yml  
 ```
-
-
-
+**sdf**
 
 
 
