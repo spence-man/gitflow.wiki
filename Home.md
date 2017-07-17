@@ -85,8 +85,8 @@ For brevity, you can create an alias that refers to that path:
 ` alias codecept=./vendor/bin/codecept`
 
 Then follow with the command you want:
-
 `codecept run`
+
 
 
 | Command | Description |
