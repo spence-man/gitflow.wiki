@@ -1,6 +1,14 @@
 ## Automated Testing Tools
 
-This is a guide for setting up and using Codeception and WP-Browser. Codeception is an all-purpose testing framework for PHP. 
+This is a guide for setting up and using Codeception and WP-Browser. Codeception is an all-purpose testing framework for PHP.
+
+### Table of Contents ###
+
+1. [Requirements](#requirements)
+2. []()
+3. []()
+4. []()
+5. []()
 
 **Codeception**
 
