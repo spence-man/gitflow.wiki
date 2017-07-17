@@ -122,6 +122,9 @@ For ease of use, the interactive setup has already been initiated and configured
 
 This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path. Please verify the configuration settings in these files if there are any errors.
 
+
+The other directories contain:
+
 ```
 tests/_data    --> Fixture data and MySQL database backup
 tests/_support --> Support code & helper functions
