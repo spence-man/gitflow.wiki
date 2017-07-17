@@ -87,12 +87,12 @@ For brevity, you can create an alias that refers to that path:
 Then follow with the command you want:
 `codecept run`
 
-
+**Commands**
 
 | Command | Description |
 | --- | --- |
-| codecept run | Run all tests |
-| codecept run acceptance | Run a specific test |
+| `codecept run` | Run all tests |
+| `codecept run acceptance` | Run a specific test |
 
 
 **Run All Tests**
