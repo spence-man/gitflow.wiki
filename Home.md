@@ -133,11 +133,11 @@ tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
 
-[Acceptance](http://codeception.com/docs/03-AcceptanceTests) - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
+**[Acceptance Tests](http://codeception.com/docs/03-AcceptanceTests)** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
 
 **[Functional Tests](http://codeception.com/docs/04-FunctionalTests)** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb). [Functional]
 
-**[Unit](http://codeception.com/docs/05-UnitTests)** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
+**[Unit Tests](http://codeception.com/docs/05-UnitTests)** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
 
 **[WPUnit](http://codeception.com/for/wordpress)** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. 
 
