@@ -66,13 +66,6 @@ This directory contains the main folders you will work with. These are the `unit
 
 **Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
 
-example:
-```
-$I->amOnPage('/login');
-$I->click('LOGIN');
-$I->see('Welcome, !');
-```
-
 **Functional Tests** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb).
 
 **Unit Tests** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
@@ -94,6 +87,12 @@ For brevity, you can create an alias that refers to that path:
 Then follow with the command you want:
 
 `codecept run`
+
+
+| Command | Description |
+| --- | --- |
+| codecept run | Run all tests |
+| codecept run acceptance | Run a specific test |
 
 
 **Run All Tests**
