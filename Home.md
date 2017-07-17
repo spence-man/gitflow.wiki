@@ -63,9 +63,6 @@ Installation is now complete.
  
 `./vendor/bin/codecept --version`
 
-_// ~Codeception 2.3.4_
-
-
 ### Usage ###
 
 **Codeception is executed** as:
