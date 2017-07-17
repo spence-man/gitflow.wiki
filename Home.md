@@ -101,7 +101,8 @@ codecept run
 See [Commands](http://codeception.com/docs/reference/Commands)
 
 ### Directories ###
-Normally, an interactive setup would be initiated at this point. For ease of use, this process has already been initiated and configured. A sample of each unit test has been included to demonstrate how Codeception for WordPress runs. A test scaffolding is already included in this repository:
+ 
+For ease of use, the interactive setup has already been initiated and configured. The setup created the test folders and suite information related to your local WordPress setup.  A sample of each unit test has been included to demonstrate how Codeception for WordPress runs. This test scaffolding is already included in this repository:
 
 ```
 |-- tests
@@ -119,7 +120,7 @@ Normally, an interactive setup would be initiated at this point. For ease of use
 ```
 
 
-This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path.
+This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path. Please verify the configuration settings in these files if there are any errors.
 
 ```
 tests/_data    --> Fixture data and MySQL database backup
