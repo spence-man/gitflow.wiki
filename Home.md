@@ -30,7 +30,7 @@ WP-browser is a package built for using Codeception with WordPress. It uses a sp
 * Codeception (2.3.4)
 
 
-**note:** Wp-Browser will install the latest Codeception.
+_**note:** Wp-Browser will install the latest Codeception._
 
 ### Installation
 
@@ -75,7 +75,7 @@ Installation is now complete.
 
 ### Usage ###
 
-**Codeception is executed** as:
+**Codeception is executed as:**
 
 `./vendor/bin/codecept`
 
@@ -133,13 +133,13 @@ tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
 
-**Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
+[Acceptance](http://codeception.com/docs/03-AcceptanceTests) - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
 
-**Functional Tests** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb). [Functional](http://codeception.com/docs/04-FunctionalTests)
+**[Functional Tests](http://codeception.com/docs/04-FunctionalTests)** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb). [Functional]
 
-**Unit Tests** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed. [Unit](http://codeception.com/docs/05-UnitTests)
+**[Unit](http://codeception.com/docs/05-UnitTests)** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
 
-**WPUnit Tests** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. [WPUnit](http://codeception.com/for/wordpress)
+**[WPUnit](http://codeception.com/for/wordpress)** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. 
 
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
