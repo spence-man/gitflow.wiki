@@ -64,7 +64,7 @@ This directory contains the main folders you will work with. These are the `unit
 
 ### Testing Suites ###
 
-**Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax.
+**Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
 
 example:
 ```
@@ -84,6 +84,7 @@ $I->see('Welcome, !');
 A sample of each unit test has been included to demonstrate how Codeception for WordPress runs.
 
 Codeception is executed as:
+
 `./vendor/bin/codecept`
 
 For brevity, you can create an alias that refers to that path:
@@ -96,38 +97,47 @@ Then follow with the command you want:
 
 
 **Run All Tests**
+
 `codecept run`
 
 **Run a Specific Test**
+
 `codecept run Acceptance`
 
 **Do a Dry Run of a Specific Test**
+
 `codecept run dry-run acceptance`
 
 **The generate command can create many types of tests/configurations**
 
 `codecept generate:cept functional "PostInsertion"`
+
 `codecept generate:cest acceptance "UserTest"`
 
 **Print a step-by-step execution**
+
 `codecept run --steps`
 
 **Print steps and debug information**
+
 `codecept run --debug`
 
 **Prints a stylized html report**
+
 `codecept run --html`
 
 **General help**
 `codecept run --h`
 
-See (http://codeception.com/docs/reference/Commands)[Commands] or (http://codeception.com/for/wordpress)[WordPress for Codeception]for more Info
+See [Commands](http://codeception.com/docs/reference/Commands) or [WordPress for Codeception](http://codeception.com/for/wordpress)for more Info
 
 
-##Database Dump##
+## Database Dump ##
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
 
-The directory for the dump is: `tests/_data/dump.sql`.
+The directory for the dump is: 
+
+`tests/_data/dump.sql`.
 
 To create a new database dump:
 
