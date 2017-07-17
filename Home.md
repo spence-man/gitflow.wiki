@@ -5,10 +5,11 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 ### Table of Contents ###
 
 1. [Requirements](#requirements)
-2. []()
-3. []()
-4. []()
-5. []()
+2. [Installation](#installation)
+3. [Directories](#directories)
+4. [Testing Suites](#testingSuites)
+5. [Usage](#usage)
+6. [Resources](#resources)
 
 **Codeception**
 
@@ -49,7 +50,7 @@ composer install
 
 This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses. 
 
-
+### Directories ###
 Normally, an interactive setup would be initiated at this point. For ease of use, this process has already been initiated and configured. A test scaffolding is already included in this repository:
 
 ```
@@ -69,6 +70,10 @@ Normally, an interactive setup would be initiated at this point. For ease of use
 
 
 This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path.
+
+tests/_data    --> Fixture data and MySQL database backup   
+tests/_support --> Support code & helper functions
+tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
 
