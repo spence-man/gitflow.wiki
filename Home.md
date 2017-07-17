@@ -9,8 +9,8 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 3. [Installation](#installation)
 4. [Usage](#usage)
 5. [Directories](#directories)
-6. [Testing Suites](#testing suites)
-7. [Database Dump](#database dump)
+6. [Testing Suites](#testing-suites)
+7. [Database Dump](#database-dump)
 8. [Resources](#resources)
 
 ### Introduction ###
