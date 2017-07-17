@@ -29,9 +29,9 @@ brew install composer
 composer --version
 ```
 
-* Install Codeception for Wordpress 
+Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you.
 
-Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you. 
+* Install Codeception for Wordpress 
 
 The composer.json file contains the WPBrowser source dependency. Simply use composer:
 
