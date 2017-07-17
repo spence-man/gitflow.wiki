@@ -7,9 +7,9 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 1. [Requirements](#requirements)
 2. [Introduction](#introduction)
 3. [Installation](#installation)
-4. [Directories](#directories)
-5. [Testing Suites](#testingsuites)
-6. [Usage](#usage)
+4. [Usage](#usage)
+5. [Directories](#directories)
+6. [Testing Suites](#testingsuites)
 7. [Database Dump](#databasedump)
 8. [Resources](#resources)
 
@@ -42,11 +42,10 @@ brew install composer
 composer --version
 ```
 
-Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you.
+Once Composer is installed, the WPBrowser package can be installed. This will install Codeception for you. Navigate to project folder root and simply use composer:
 
-* Install Codeception for Wordpress 
-
-The composer.json file contains the WPBrowser source dependency. Simply use composer:
+* composer require lucatume/wp-browser --dev 
+Navigate to project folder root and simply use composer: 
 
 ```
 composer install
@@ -54,8 +53,43 @@ composer install
 
 This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses. 
 
+**Codeception is executed** as:
+
+`./vendor/bin/codecept`
+
+
+
+**Create Database Dump**
+```
+cd tests/_data/
+mysqldump chappress_dev > dump.sql
+```
+
+For brevity, you can create an **alias** that refers to that path:
+
+``` 
+alias codecept=./vendor/bin/codecept
+codecept run
+```
+
+### Usage ###
+
+| Command | Description |
+| --- | --- |
+| `codecept run` | Run all tests |
+| `codecept run acceptance` | Run a specific test |
+| `codecept run dry-run acceptance` | Do a dry run of a specific test |
+| `codecept run --steps` | Print a step-by-step execution |
+| `codecept run --debug` | Print steps and debug information |
+| `codecept run --html` | Prints a stylized html report |
+| `codecept generate:cept functional "PostInsertion"` | Generate a functional test |
+| `codecept generate:cest acceptance "UserTest"` | Generate an acceptance test |
+| `codecept run --h` | General help |
+
+See [Commands](http://codeception.com/docs/reference/Commands)
+
 ### Directories ###
-Normally, an interactive setup would be initiated at this point. For ease of use, this process has already been initiated and configured. A test scaffolding is already included in this repository:
+Normally, an interactive setup would be initiated at this point. For ease of use, this process has already been initiated and configured. A sample of each unit test has been included to demonstrate how Codeception for WordPress runs. A test scaffolding is already included in this repository:
 
 ```
 |-- tests
@@ -91,47 +125,10 @@ tests/_output  --> Output log & Reports
 
 **WPUnit Tests** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. [More Info](http://codeception.com/for/wordpress)
 
-### Usage ###
-
-A sample of each unit test has been included to demonstrate how Codeception for WordPress runs.
-
-**Codeception is executed** as:
-
-`./vendor/bin/codecept`
-
-For brevity, you can create an **alias** that refers to that path:
-
-``` 
-alias codecept=./vendor/bin/codecept
-codecept run
-```
-
-| Command | Description |
-| --- | --- |
-| `codecept run` | Run all tests |
-| `codecept run acceptance` | Run a specific test |
-| `codecept run dry-run acceptance` | Do a dry run of a specific test |
-| `codecept run --steps` | Print a step-by-step execution |
-| `codecept run --debug` | Print steps and debug information |
-| `codecept run --html` | Prints a stylized html report |
-| `codecept generate:cept functional "PostInsertion"` | Generate a functional test |
-| `codecept generate:cest acceptance "UserTest"` | Generate an acceptance test |
-| `codecept run --h` | General help |
-
-See [Commands](http://codeception.com/docs/reference/Commands)
-
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
 
-The directory for the dump is: 
-
-`tests/_data/dump.sql`.
-
-To create a new database dump:
-
-`mysqldump -u [uname] -p[password] db_name > db_backup.sql`
-
-_note: there is no space between -p & password._
+The directory for the dump is: `tests/_data/dump.sql`.
 
 
 ### Resources ###
