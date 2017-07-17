@@ -10,7 +10,8 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 4. [Directories](#directories)
 5. [Testing Suites](#testingsuites)
 6. [Usage](#usage)
-7. [Resources](#resources)
+7. [Database Dump](#databasedump)
+8. [Resources](#resources)
 
 ### Introduction ###
 
@@ -80,13 +81,13 @@ tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
 
-**Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
+**Acceptance Tests** - Reproduces user's actions in a scenario in clear and direct syntax. [More Info](http://codeception.com/docs/03-AcceptanceTests)
 
-**Functional Tests** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb).
+**Functional Tests** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb). [More Info](http://codeception.com/docs/04-FunctionalTests)
 
-**Unit Tests** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
+**Unit Tests** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed. [More Info](http://codeception.com/docs/05-UnitTests)
 
-**WPUnit Tests** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file.
+**WPUnit Tests** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. [More Info](http://codeception.com/for/wordpress)
 
 ### Usage ###
 
@@ -115,11 +116,9 @@ codecept run
 | `codecept generate:cest acceptance "UserTest"` | Generate an acceptance test |
 | `codecept run --h` | General help |
 
+See [Commands](http://codeception.com/docs/reference/Commands)
 
-See [Commands](http://codeception.com/docs/reference/Commands) or [WordPress for Codeception](http://codeception.com/for/wordpress)for more Info
-
-
-## Database Dump ##
+### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
 
 The directory for the dump is: 
