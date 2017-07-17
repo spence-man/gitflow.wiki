@@ -75,8 +75,10 @@ Normally, an interactive setup would be initiated at this point. For ease of use
 
 This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path.
 
-tests/_data    --> Fixture data and MySQL database backup   
+tests/_data    --> Fixture data and MySQL database backup
+   
 tests/_support --> Support code & helper functions
+
 tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
@@ -129,7 +131,7 @@ To create a new database dump:
 
 `mysqldump -u [uname] -p[password] db_name > db_backup.sql`
 
-note: there is no space between -p & password.
+_note: there is no space between -p & password._
 
 
 ### Resources ###
