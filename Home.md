@@ -7,7 +7,7 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 1. [Requirements](#requirements)
 2. [Installation](#installation)
 3. [Directories](#directories)
-4. [Testing Suites](#testingSuites)
+4. [Testing Suites](#testingsuites)
 5. [Usage](#usage)
 6. [Resources](#resources)
 
@@ -89,18 +89,16 @@ tests/_output  --> Output log & Reports
 
 A sample of each unit test has been included to demonstrate how Codeception for WordPress runs.
 
-Codeception is executed as:
+**Codeception is executed** as:
 
 `./vendor/bin/codecept`
 
-For brevity, you can create an alias that refers to that path:
+For brevity, you can create an **alias** that refers to that path:
 
-` alias codecept=./vendor/bin/codecept`
-
-Then follow with the command you want:
-`codecept run`
-
-***
+``` 
+alias codecept=./vendor/bin/codecept
+codecept run
+```
 
 | Command | Description |
 | --- | --- |
