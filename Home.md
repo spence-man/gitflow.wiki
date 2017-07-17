@@ -5,11 +5,14 @@ This is a guide for setting up and using Codeception and WP-Browser. Codeception
 ### Table of Contents ###
 
 1. [Requirements](#requirements)
-2. [Installation](#installation)
-3. [Directories](#directories)
-4. [Testing Suites](#testingsuites)
-5. [Usage](#usage)
-6. [Resources](#resources)
+2. [Introduction](#introduction)
+3. [Installation](#installation)
+4. [Directories](#directories)
+5. [Testing Suites](#testingsuites)
+6. [Usage](#usage)
+7. [Resources](#resources)
+
+### Introduction ###
 
 **Codeception**
 
