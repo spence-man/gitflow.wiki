@@ -133,7 +133,7 @@ tests/_output  --> Output log & Reports
 
 ### Testing Suites ###
 
-**[Acceptance Tests](http://codeception.com/docs/03-AcceptanceTests)** - Reproduces user's actions in a scenario in clear and direct syntax. [Acceptance](http://codeception.com/docs/03-AcceptanceTests)
+**[Acceptance Tests](http://codeception.com/docs/03-AcceptanceTests)** - Reproduces user's actions in a scenario in clear and direct syntax.
 
 **[Functional Tests](http://codeception.com/docs/04-FunctionalTests)** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb). [Functional]
 
